@@ -1,5 +1,5 @@
 pipeline{
-  agent any
+  agent { label 'worker' }
   stages {
     stage('Branch test'){
       steps{
